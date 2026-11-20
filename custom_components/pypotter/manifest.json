@@ -1,0 +1,12 @@
+{
+  "domain": "pypotter",
+  "name": "PyPotter",
+  "codeowners": ["@JustBeanie"],
+  "config_flow": true,
+  "dependencies": ["http", "mqtt"],
+  "documentation": "https://github.com/JustBeanie/pypotter-home-assistant",
+  "integration_type": "device",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/JustBeanie/pypotter-home-assistant/issues",
+  "version": "0.1.0"
+}

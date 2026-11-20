@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect PyPotter",
+        "description": "Use the PyPotter server address and the PYPOTTER_API_TOKEN configured on that server.",
+        "data": {"url": "PyPotter URL", "api_token": "PyPotter API token"}
+      },
+      "reconfigure": {
+        "title": "Update PyPotter connection",
+        "data": {"url": "PyPotter URL", "api_token": "PyPotter API token"}
+      }
+    },
+    "error": {
+      "invalid_url": "Enter a valid HTTPS URL. HTTP is supported on loopback.",
+      "invalid_auth": "Enter the API token configured on the PyPotter server.",
+      "mqtt_disabled": "Enable MQTT publishing on the PyPotter server.",
+      "cannot_connect": "Could not reach a compatible PyPotter server.",
+      "duplicate_topic": "Another PyPotter instance uses this MQTT topic prefix."
+    },
+    "abort": {
+      "mqtt_required": "Set up and enable Home Assistant's MQTT integration first.",
+      "already_configured": "This PyPotter instance is already configured.",
+      "unique_id_mismatch": "This address belongs to a different PyPotter instance.",
+      "reconfigure_successful": "PyPotter connection updated."
+    }
+  },
+  "entity": {
+    "event": {"spell_cast": {"name": "Spell cast"}},
+    "binary_sensor": {"connection": {"name": "Connection"}}
+  }
+}
