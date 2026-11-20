@@ -9,7 +9,7 @@ Cast spells, train gestures, and watch physical wand casts from your Home Assist
 ## Before installing
 
 - Use Home Assistant Core 2026.11 or later with the [MQTT integration](https://www.home-assistant.io/integrations/mqtt/) configured.
-- Run a PyPotter backend that provides the authenticated `GET /api/v1/instance` endpoint. Enable MQTT on PyPotter and point it at the same broker. Set a generated ASCII secret as `PYPOTTER_API_TOKEN` on PyPotter. Leave `PYPOTTER_EDGE_MODE=on` to keep the web GUI accessible.
+- Run PyPotter with the [companion backend changes](https://github.com/JustBeanie/PyPotter/pull/59). This backend provides the authenticated `GET /api/v1/instance` endpoint. Enable MQTT on PyPotter and point it at the same broker. Set a generated ASCII secret as `PYPOTTER_API_TOKEN` on PyPotter. Leave `PYPOTTER_EDGE_MODE=on` to keep the web GUI accessible.
 - Give Home Assistant the HTTPS URL of your PyPotter server. HTTP is supported on loopback when both processes share that address. For a separate host, use a trusted certificate and put PyPotter behind a private HTTPS reverse proxy. In the supplied Compose setup, PyPotter is published on the Docker host's loopback for use by a proxy on that host.
 
 ## Install
