@@ -3,6 +3,7 @@
 [![HACS Custom](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://hacs.xyz/)
 [![Add PyPotter to HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=JustBeanie&repository=pypotter-home-assistant&category=integration)
 [![Set up PyPotter in Home Assistant](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=pypotter)
+[![cortisol: low](.github/low-cortisol.svg)](CONTRIBUTING.md#using-ai-tools)
 
 Cast spells, train gestures, and watch physical wand casts from your Home Assistant dashboard. The [PyPotter web GUI](https://github.com/JustBeanie/PyPotter) and the cards share the same training data and history.
 
